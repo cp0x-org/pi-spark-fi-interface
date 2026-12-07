@@ -1,6 +1,6 @@
 # Permissionless Spark Interface by cp0x
 
-An open-source, permissionless interface for the Spark protocol, designed to be fully permissionless and enable direct, unrestricted interaction with smart contracts.
+An open-source, permissionless alternative frontend for the Spark protocol hosted live at [spark.cp0x.com](https://spark.cp0x.com/). It enables direct, unrestricted on-chain interaction with Spark smart contracts with no geo-restrictions and no tracking.
 
 ## Application Links
 - Website: [pi.cp0x.com](https://pi.cp0x.com/)

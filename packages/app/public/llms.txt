@@ -1,0 +1,11 @@
+# Spark Permissionless Interface by cp0x
+
+> Open-source, permissionless alternative frontend for the Spark protocol hosted by cp0x. Direct on-chain access to Spark lending, borrowing and savings with no geo-restrictions and no tracking.
+
+## Links
+
+- [Live interface](https://spark.cp0x.com/)
+- [Permissionless Interfaces catalog](https://pi.cp0x.com/)
+- [DeFi Restrictions Monitor](https://restricted.cp0x.com/)
+- [Source code](https://github.com/cp0x-org/pi-spark-fi-interface)
+- [cp0x](https://cp0x.com/)
